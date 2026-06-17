@@ -1,0 +1,4 @@
+Program [line 1]
+  VarDecl name="foo" type=int is_array=no array_length=1 [line 1]
+  VarDecl name="fee" type=bool is_array=no array_length=1 [line 2]
+  VarDecl name="fum" type=void is_array=no array_length=1 [line 3]

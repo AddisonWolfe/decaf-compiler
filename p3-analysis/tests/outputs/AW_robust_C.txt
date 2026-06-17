@@ -1,0 +1,63 @@
+Program [line 1]
+SYM TABLE:
+ print_int : (int) -> void
+ print_bool : (bool) -> void
+ print_str : (str) -> void
+ check_limit : (int, int) -> bool
+ increment_all : () -> void
+ compute_sum : (bool) -> int
+ main : () -> int
+ nums : int [3]
+ flags : bool [2]
+ counter : int
+
+  FuncDecl name="check_limit" return_type=bool parameters={x:int,y:int} [line 7]
+  SYM TABLE:
+   x : int
+   y : int
+
+    Block [line 7]
+    SYM TABLE:
+     within : bool
+
+  FuncDecl name="increment_all" return_type=void parameters={} [line 14]
+  SYM TABLE:
+
+    Block [line 14]
+    SYM TABLE:
+     i : int
+
+        Block [line 17]
+        SYM TABLE:
+
+  FuncDecl name="compute_sum" return_type=int parameters={cond:bool} [line 25]
+  SYM TABLE:
+   cond : bool
+
+    Block [line 25]
+    SYM TABLE:
+     total : int
+
+        Block [line 28]
+        SYM TABLE:
+
+        Block [line 30]
+        SYM TABLE:
+
+  FuncDecl name="main" return_type=int parameters={} [line 37]
+  SYM TABLE:
+
+    Block [line 37]
+    SYM TABLE:
+     limit : int
+     final_sum : int
+
+        Block [line 43]
+        SYM TABLE:
+
+            Block [line 45]
+            SYM TABLE:
+
+            Block [line 47]
+            SYM TABLE:
+

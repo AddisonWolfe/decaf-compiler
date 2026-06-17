@@ -1,0 +1,31 @@
+digraph AST {
+3 [shape=box, label="VarDecl name='foo'"];
+4 [shape=box, label="Return"];
+2 [shape=box, label="Block\nsymbolTable: \n  foo : int"];
+2 -> 3;
+2 -> 4;
+1 [shape=box, label="FuncDecl name='foo'\ntype: void\nsymbolTable: \n  foo : bool"];
+1 -> 2;
+7 [shape=box, label="VarDecl name='b'"];
+8 [shape=box, label="VarDecl name='a'"];
+10 [shape=box, label="Location name='a'\ntype: int"];
+12 [shape=box, label="Literal value=0\ntype: int"];
+11 [shape=box, label="Location name='b'\ntype: int"];
+11 -> 12;
+9 [shape=box, label="Assignment"];
+9 -> 10;
+9 -> 11;
+14 [shape=box, label="Location name='x'\ntype: ???"];
+13 [shape=box, label="Return"];
+13 -> 14;
+6 [shape=box, label="Block\nsymbolTable: \n  b : int\n  a : int"];
+6 -> 7;
+6 -> 8;
+6 -> 9;
+6 -> 13;
+5 [shape=box, label="FuncDecl name='main'\ntype: int\nsymbolTable: (empty)"];
+5 -> 6;
+0 [shape=box, label="Program\nsymbolTable: \n  print_int : (int) -> void\n  print_bool : (bool) -> void\n  print_str : (str) -> void\n  foo : (bool) -> void\n  main : () -> int"];
+0 -> 1;
+0 -> 5;
+}

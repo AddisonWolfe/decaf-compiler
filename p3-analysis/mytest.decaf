@@ -1,0 +1,12 @@
+def void foo(bool foo){
+    int foo;
+    return;
+}
+
+def int main()
+{
+    int b; 
+    int a;
+    a = b[0];
+    return x;
+}

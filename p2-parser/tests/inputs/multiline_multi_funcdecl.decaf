@@ -1,0 +1,19 @@
+int a;
+int b;
+int c;
+
+def int add(int x, int y)
+{
+    int result;
+    result = x + y;
+    return result;
+}
+
+def int main()
+{
+    a = 4;
+    b = 5;
+    c = add(a, b);
+
+    return c;
+}

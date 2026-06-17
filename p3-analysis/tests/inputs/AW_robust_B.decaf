@@ -1,0 +1,91 @@
+// --- Global variables ---
+int nums[3];
+bool flags[2];
+int counter;
+
+// --- Simple helper with mixed arithmetic and logic ---
+def bool check_limit(int x, int y) {
+    bool within;
+    // Nested relational + logical
+    within = (x < y) && !(y == 0);
+    return within;
+}
+
+// --- Function demonstrating local shadowing and arithmetic ---
+def int compute_sum(int base) {
+    int total;
+    int i;
+    i = 0;
+    total = 0;
+
+    // bounded while loop — guaranteed termination
+    while (i < 3) {
+        total = total + nums[i];
+        if (i % 2 == 0) {
+            total = total + base;
+        } else {
+            total = total - base;
+        }
+        i = i + 1;
+    }
+
+    return total;
+}
+
+// --- Void function modifying globals ---
+def void reset_flags() {
+    int i;
+    i = 0;
+    while (i < 2) {
+        flags[i] = false;
+        i = i + 1;
+    }
+    return;
+}
+
+// --- Main driver function ---
+def int main() {
+    int limit;
+    int final_sum;
+    bool cond;
+    int i;
+    int counter;
+    limit = 10;
+    counter = 0;
+
+    // Initialize array contents
+    nums[0] = 1;
+    nums[1] = 2;
+    nums[2] = 3;
+
+    reset_flags();
+
+    // Bounded loop — terminates once i reaches 3
+    i = 0;
+    while (i < 3) {
+        if (nums[i] < limit && !flags[0]) {
+            flags[0] = true;
+        } else {
+            flags[0] = false;
+        }
+
+        // incrementing ensures loop termination
+        i = i + 1;
+
+        // local shadowing within loop (valid)
+        
+        counter = i + 5;  // local shadow, okay
+    }
+
+    // boolean expressions and valid function call
+    cond = flags[0] || flags[1];
+    final_sum = compute_sum(2);
+
+    if (cond && (final_sum < 50)) {
+        final_sum = final_sum + 5;
+    } else {
+        final_sum = final_sum - 1;
+    }
+
+    return final_sum;
+}

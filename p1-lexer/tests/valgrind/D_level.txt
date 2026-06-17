@@ -1,0 +1,20 @@
+==3727696== Memcheck, a memory error detector
+==3727696== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==3727696== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==3727696== Command: ../decaf inputs/dlevel.decaf
+==3727696== 
+SYMBOL   [line 001]  (
+SYMBOL   [line 001]  )
+SYMBOL   [line 001]  +
+SYMBOL   [line 001]  *
+DECLIT   [line 001]  123
+ID       [line 001]  id
+==3727696== 
+==3727696== HEAP SUMMARY:
+==3727696==     in use at exit: 0 bytes in 0 blocks
+==3727696==   total heap usage: 1,902 allocs, 1,902 frees, 173,176 bytes allocated
+==3727696== 
+==3727696== All heap blocks were freed -- no leaks are possible
+==3727696== 
+==3727696== For lists of detected and suppressed errors, rerun with: -s
+==3727696== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

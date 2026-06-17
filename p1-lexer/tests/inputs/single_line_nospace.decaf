@@ -1,0 +1,1 @@
+int a=0;int b=1;int c=2;int d=(a+b)*c/1%2;bool f=true&&false||!true;if(f){a=b+c;}else{d=a-b;}return d+a+b+c;

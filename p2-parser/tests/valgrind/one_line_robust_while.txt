@@ -1,0 +1,38 @@
+==947609== Memcheck, a memory error detector
+==947609== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==947609== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==947609== Command: ../decaf inputs/one_line_robust_while.decaf
+==947609== 
+Program [line 1]
+  FuncDecl name="main" return_type=int parameters={} [line 1]
+    Block [line 1]
+      Whileloop [line 1]
+        Binaryop op="&&" [line 1]
+          Binaryop op="<" [line 1]
+            Location name="x" [line 1]
+            Literal type=int value=10 [line 1]
+          Location name="flag" [line 1]
+        Block [line 1]
+          Assignment [line 1]
+            Location name="x" [line 1]
+            Binaryop op="+" [line 1]
+              Location name="x" [line 1]
+              Literal type=int value=1 [line 1]
+          Assignment [line 1]
+            Location name="y" [line 1]
+            Binaryop op="*" [line 1]
+              Location name="y" [line 1]
+              Literal type=int value=2 [line 1]
+          Assignment [line 1]
+            Location name="flag" [line 1]
+            Unaryop op="!" [line 1]
+              Location name="flag" [line 1]
+==947609== 
+==947609== HEAP SUMMARY:
+==947609==     in use at exit: 0 bytes in 0 blocks
+==947609==   total heap usage: 1,918 allocs, 1,918 frees, 226,948 bytes allocated
+==947609== 
+==947609== All heap blocks were freed -- no leaks are possible
+==947609== 
+==947609== For lists of detected and suppressed errors, rerun with: -s
+==947609== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

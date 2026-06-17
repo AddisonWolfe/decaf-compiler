@@ -1,0 +1,7 @@
+KEYWORD  [line 001]  def
+ID       [line 001]  myFunc
+KEYWORD  [line 002]  int
+ID       [line 002]  x
+ID       [line 003]  returnValue
+ID       [line 003]  Foo
+ID       [line 003]  Bar123

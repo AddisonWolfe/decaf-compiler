@@ -1,0 +1,56 @@
+// Global variables
+int nums[3];
+bool flags[2];
+int counter;
+
+// A helper function with parameters and boolean logic
+def bool check_limit(int x, int y) {
+    bool within;
+    within = (x < y) && (y <= 10);
+    return within;
+}
+
+// A void function to modify globals (valid)
+def void increment_all() {
+    int i;
+    i = 0;
+    while (i < 3) {
+        nums[i] = nums[i] + 1;
+        i = i + 1;
+    }
+    return;
+}
+
+// A function that mixes arithmetic and boolean expressions
+def int compute_sum(bool cond) {
+    int total;
+    total = 0;
+    if (cond) {
+        total = nums[0] + nums[1] + nums[2];
+    } else {
+        total = (3 * 4) / 2 + 5;
+    }
+    return total;
+}
+
+// The main function combining loops, calls, and conditionals
+def int main() {
+    int limit;
+    int final_sum;
+    limit = 10;
+    counter = 0;
+
+    while (check_limit(counter, limit)) {
+        increment_all();
+        if (nums[0] < limit && !flags[0]) {
+            flags[0] = true;
+        } else {
+            flags[0] = false;
+        }
+        counter = counter + 1;
+    }
+
+    // Call compute_sum with a boolean expression
+    final_sum = compute_sum(flags[0] || flags[1]);
+    return final_sum;
+}

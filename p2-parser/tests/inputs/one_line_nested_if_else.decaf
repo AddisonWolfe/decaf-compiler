@@ -1,0 +1,1 @@
+def int main(){if(x<5){x=x+1;}else{if(y==0){y=42;}else{y=y-1;}}}

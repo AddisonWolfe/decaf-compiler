@@ -1,0 +1,15 @@
+A_sourceinfo                   pass
+basic_valid_VarDecl            pass
+one_line_if_else               pass
+one_line_robust_if_else        pass
+one_line_nested_if_else        pass
+one_line_robust_while          pass
+one_line_nested_while          pass
+multiline_multi_funcdecl       pass
+multiline_robust_multi_funcdecl pass
+No memory leak found.
+No uninitialized value found.
+========================================
+ NOTICE: THIS TESTSUITE IS INCOMPLETE.
+YOU WILL BE GRADED ON OTHER TEST CASES.
+        WRITE YOUR OWN TESTS!

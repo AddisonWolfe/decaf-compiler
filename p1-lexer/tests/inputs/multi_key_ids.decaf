@@ -1,0 +1,3 @@
+int For = 2; // should succeed (case-sensitive)
+int iftrue = 7; // valid: single identifier, not 'if' + 'true'
+bool whilexelse = false; // valid: single identifier

@@ -1,0 +1,1 @@
+def int main() { if ((x+1<y*2)&&!flag) { arr[3]=(x-y)*42; } else { str="hello"+"world"; } }

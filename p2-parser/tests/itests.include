@@ -1,0 +1,14 @@
+# list of integration tests
+#  format: run_test <TAG> <ARGS>
+#    <TAG>      used as the root for all filenames (i.e., "expected/$TAG.txt")
+#    <ARGS>     command-line arguments to test
+
+run_test    A_sourceinfo                "inputs/add.decaf"
+run_test    basic_valid_VarDecl         "inputs/basic_valid_VarDecl.decaf"
+run_test    one_line_if_else            "inputs/one_line_if_else.decaf"
+run_test    one_line_robust_if_else     "inputs/one_line_robust_if_else.decaf"
+run_test    one_line_nested_if_else     "inputs/one_line_nested_if_else.decaf"
+run_test    one_line_robust_while       "inputs/one_line_robust_while.decaf"
+run_test    one_line_nested_while       "inputs/one_line_nested_while.decaf"
+run_test    multiline_multi_funcdecl    "inputs/multiline_multi_funcdecl.decaf"
+run_test    multiline_robust_multi_funcdecl "inputs/multiline_robust_multi_funcdecl.decaf"

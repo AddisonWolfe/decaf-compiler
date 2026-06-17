@@ -1,0 +1,28 @@
+    .pos 0 code
+    jmp _start
+    
+    .pos 0x100 data
+    
+    .pos 0x400 code
+_start:
+    irmovq $1, %rbx
+    irmovq _stack, %rsp
+    call main
+    halt
+    
+main:
+    pushq %rbp
+    rrmovq %rsp, %rbp
+    irmovq $0, %r8
+    addq %r8, %rsp
+    irmovq $4, %rcx
+    rrmovq %rcx, %rax
+    jmp l0
+l0:
+    rrmovq %rbp, %rsp
+    popq %rbp
+    ret
+    
+    .pos 0xf00 stack
+_stack:
+    
